@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## I'm Covenant, and I'm a budding Data Analyst based in Nigeria
+
+## I love to work with data that makes a real-world impact and answers questions. It's like being in a world where there's so much to unravel, and every answer is a key to the next adventure.
+
+## My main tech stacks are SQL (PostgreSQL and MySQL), Python (pandas, numpy, Jupyter, scikit-learn, matplotlib, seaborn), PowerBI
+
+## I'm gradually filling up my technical resume, but you can start here
+
+## Outside this box, I love to read good books, crochet, write, and learn about the world I live in. If you're interested, here's[ my Substack]([https://substack.com/@covey2025])
